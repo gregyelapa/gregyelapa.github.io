@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yelapa Software</title>
+<meta name="description" content="Yelapa Software builds OneLatex and Obsitex, two web apps that turn your notes into a finished LaTeX document and PDF.">
+<style>
+  :root {
+    --ink: #1f2430;
+    --muted: #5b6478;
+    --line: #e4e7ee;
+    --bg: #ffffff;
+    --panel: #f7f8fb;
+    --accent: #5E2E90;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  h1 { margin: 0 0 12px; font-size: 34px; letter-spacing: -0.4px; }
+  header p { margin: 0; color: var(--muted); font-size: 19px; max-width: 46ch; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin: 48px 0 16px; }
+  .product {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 16px;
+    background: var(--panel);
+  }
+  .product h3 { margin: 0 0 6px; font-size: 22px; }
+  .product h3 a { color: var(--accent); text-decoration: none; }
+  .product h3 a:hover { text-decoration: underline; }
+  .product p { margin: 0 0 14px; color: var(--muted); }
+  .meta { font-size: 15px; color: var(--muted); }
+  .meta a { color: var(--accent); }
+  .meta span { white-space: nowrap; }
+  .sep { color: var(--line); padding: 0 8px; }
+  footer {
+    margin-top: 56px;
+    padding: 28px 0 64px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    color: var(--muted);
+  }
+  footer p { margin: 0 0 8px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e9ecf3; --muted: #a2abbd; --line: #2b3140; --bg: #14171e; --panel: #1a1e27; --accent: #b28bd8; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Yelapa Software</h1>
+    <p>Two small web apps that turn the notes you already keep into a finished LaTeX document and PDF.</p>
+  </header>
+
+  <h2>Products</h2>
+
+  <div class="product">
+    <h3><a href="https://www.onelatex.com">OneLatex</a></h3>
+    <p>Reads a OneNote notebook and writes a LaTeX document from it. Export to Overleaf, GitHub, OneDrive or your browser.</p>
+    <p class="meta">
+      <span>Subscription, CHF 1 per month</span><span class="sep">|</span><a href="https://www.onelatex.com/terms/">Terms</a><span class="sep">|</span><a href="mailto:support@onelatex.com">support@onelatex.com</a>
+    </p>
+  </div>
+
+  <div class="product">
+    <h3><a href="https://www.obsitex.com">Obsitex</a></h3>
+    <p>Reads an Obsidian vault, from OneDrive or a local folder, and writes a LaTeX document from it. Same export paths.</p>
+    <p class="meta">
+      <span>Subscription, CHF 1 per month</span><span class="sep">|</span><a href="https://www.obsitex.com/terms/">Terms</a><span class="sep">|</span><a href="mailto:support@obsitex.com">support@obsitex.com</a>
+    </p>
+  </div>
+
+  <h2>Billing</h2>
+  <p>Payments are handled by Stripe. On your card statement the charge appears as <strong>YELAPA SOFTWARE</strong>. You can cancel at any time from inside the app you subscribed to.</p>
+
+  <h2>Contact</h2>
+  <p>Write to the address of the product you use. Both mailboxes are read by the same person.</p>
+
+  <footer>
+    <p>Yelapa Software, Bern, Switzerland.</p>
+    <p>This page sets no cookies and collects nothing.</p>
+  </footer>
+
+</div>
+</body>
+</html>
